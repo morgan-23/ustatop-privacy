@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UstaTop — Maxfiylik Siyosati</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', sans-serif; background: #f8fafc; color: #1e293b; }
+  .hero { background: linear-gradient(135deg, #0f0c29, #302b63); color: #fff; padding: 40px 20px; text-align: center; }
+  .hero h1 { font-size: 24px; font-weight: 800; }
+  .hero p { color: rgba(255,255,255,.6); font-size: 14px; margin-top: 6px; }
+  .container { max-width: 700px; margin: 0 auto; padding: 30px 20px; }
+  .card { background: #fff; border-radius: 16px; padding: 24px; margin-bottom: 16px; box-shadow: 0 2px 8px rgba(0,0,0,.06); }
+  h2 { font-size: 17px; font-weight: 800; color: #1e293b; margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
+  p { font-size: 14px; color: #475569; line-height: 1.7; margin-bottom: 10px; }
+  ul { padding-left: 20px; }
+  ul li { font-size: 14px; color: #475569; line-height: 1.8; }
+  .footer { text-align: center; padding: 24px; color: #94a3b8; font-size: 13px; }
+  a { color: #FF6B35; }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div style="font-size:40px;margin-bottom:8px">🔒</div>
+  <h1>Maxfiylik Siyosati</h1>
+  <p>UstaTop ilovasi — So'nggi yangilanish: 2024-yil 1-yanvar</p>
+</div>
+
+<div class="container">
+
+  <div class="card">
+    <h2>📋 Umumiy ma'lumot</h2>
+    <p>UstaTop ("biz", "ilova") foydalanuvchilarning shaxsiy ma'lumotlarini himoya qilishni o'z zimmasiga oladi. Ushbu maxfiylik siyosati ilovamizdan foydalanishda qanday ma'lumotlar to'planishi va ular qanday ishlatilishini tushuntiradi.</p>
+  </div>
+
+  <div class="card">
+    <h2>📊 Qanday ma'lumotlar to'planadi</h2>
+    <ul>
+      <li>Ism va familiya (ro'yxatdan o'tishda)</li>
+      <li>Telefon raqam (kirish va tasdiqlash uchun)</li>
+      <li>Joylashuv ma'lumotlari (yaqin ustalarni topish uchun)</li>
+      <li>Buyurtma tarixi va ma'lumotlari</li>
+      <li>Qurilma ma'lumotlari (push notification uchun)</li>
+      <li>To'lov tranzaksiya ma'lumotlari</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>🎯 Ma'lumotlar qanday ishlatiladi</h2>
+    <ul>
+      <li>Xizmat ko'rsatish va buyurtmalarni boshqarish</li>
+      <li>Yaqin atrofdagi ustalarni ko'rsatish</li>
+      <li>Buyurtma holati haqida xabar berish</li>
+      <li>To'lovlarni qayta ishlash</li>
+      <li>Xizmat sifatini yaxshilash</li>
+      <li>Texnik yordam ko'rsatish</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>🤝 Ma'lumotlar uchinchi tomonlarga berilishimi</h2>
+    <p>Biz shaxsiy ma'lumotlaringizni uchinchi shaxslarga sotmaymiz. Faqat quyidagi holatlarda ulashiladi:</p>
+    <ul>
+      <li><strong>Payme va Click</strong> — to'lov ma'lumotlari to'lov tizimlariga uzatiladi</li>
+      <li><strong>Firebase (Google)</strong> — push notification uchun qurilma tokeni</li>
+      <li><strong>Eskiz.uz</strong> — SMS tasdiqlash uchun telefon raqam</li>
+      <li><strong>Yandex Maps</strong> — joylashuv ma'lumotlari xaritada ko'rsatish uchun</li>
+      <li><strong>Qonun talabi</strong> — davlat organlarining rasmiy so'rovi asosida</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>📍 Joylashuv ma'lumotlari</h2>
+    <p>Ilova yaqin atrofdagi ustalarni ko'rsatish uchun joylashuvingizni so'raydi. Bu ma'lumot faqat xizmat ko'rsatish maqsadida ishlatiladi va serverda saqlanmaydi. Joylashuvga ruxsatni istalgan vaqt telefon sozlamalaridan o'chirib qo'yishingiz mumkin.</p>
+  </div>
+
+  <div class="card">
+    <h2>🔐 Ma'lumotlar xavfsizligi</h2>
+    <ul>
+      <li>Barcha ma'lumotlar SSL/TLS orqali shifrlangan holda uzatiladi</li>
+      <li>Parollar bcrypt algoritmi bilan hash qilinadi</li>
+      <li>JWT token asosida autentifikatsiya</li>
+      <li>Serverlar muntazam xavfsizlik tekshiruvlaridan o'tkaziladi</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>👤 Foydalanuvchi huquqlari</h2>
+    <p>Siz quyidagi huquqlarga egasiz:</p>
+    <ul>
+      <li>Ma'lumotlaringizni ko'rish va tahrirlash</li>
+      <li>Hisobingizni o'chirish</li>
+      <li>Ma'lumotlaringizni eksport qilish</li>
+      <li>Marketing xabarlardan voz kechish</li>
+    </ul>
+    <p style="margin-top:10px">Iltimos, so'rovlar uchun: <a href="mailto:privacy@ustatop.uz">privacy@ustatop.uz</a></p>
+  </div>
+
+  <div class="card">
+    <h2>🍪 Cookie va analitika</h2>
+    <p>Ilova Firebase Analytics dan foydalanadi — bu xizmat foydalanish statistikasini to'playdi. Analitikani ilova sozlamalaridan o'chirib qo'yishingiz mumkin.</p>
+  </div>
+
+  <div class="card">
+    <h2>👶 Bolalar maxfiyligi</h2>
+    <p>UstaTop 18 yoshdan kichik foydalanuvchilar uchun mo'ljallanmagan. Biz ataylab 18 yoshdan kichik shaxslardan ma'lumot to'plamaymiz.</p>
+  </div>
+
+  <div class="card">
+    <h2>📝 Siyosat o'zgarishlari</h2>
+    <p>Ushbu siyosat vaqti-vaqti bilan yangilanishi mumkin. Muhim o'zgarishlar haqida email yoki push notification orqali xabar beramiz.</p>
+  </div>
+
+  <div class="card">
+    <h2>📞 Bog'lanish</h2>
+    <ul>
+      <li>📧 Email: <a href="mailto:support@ustatop.uz">support@ustatop.uz</a></li>
+      <li>🌐 Veb: <a href="https://ustatop.uz">www.ustatop.uz</a></li>
+      <li>📞 Telefon: +998 71 200 00 00</li>
+      <li>📍 Manzil: Toshkent, O'zbekiston</li>
+    </ul>
+  </div>
+
+</div>
+
+<div class="footer">
+  © 2024 UstaTop. Barcha huquqlar himoyalangan.<br>
+  <a href="mailto:privacy@ustatop.uz">privacy@ustatop.uz</a>
+</div>
+
+</body>
+</html>
